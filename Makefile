@@ -13,7 +13,8 @@
 NAME = philo
 #  find *.c | xargs echo
 
-SRCS =  src/main.c src/utils.c src/init.c src/actions.c src/monitor.c
+SRCS =  src/main.c src/utils.c src/init.c src/actions.c src/errors.c \
+	src/monitor_routine.c src/philo_routine.c src/syncro_utils.c
 OBJS = $(SRCS:.c=.o)
 
 CC = cc
